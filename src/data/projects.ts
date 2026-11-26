@@ -8,7 +8,6 @@ export const projects: Project[] = [
     tags: ["Next.js 16", "TypeScript", "Tailwind CSS", "Web Audio API"],
     category: "Frontend",
     image: "/assets/projects/S.S_CodeCraft.png",
-    featured: true,
     highlights: [
       "Custom 8-bit Web Audio synthesizer and procedural wave visualizer",
       "Interactive walking character with real-time dialogue and emotes",

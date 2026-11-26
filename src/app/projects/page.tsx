@@ -6,7 +6,6 @@ import {
   Anchor,
   Compass,
   ExternalLink,
-  Star,
   Sparkles,
   ArrowRight,
   FolderGit2,
@@ -136,12 +135,6 @@ export default function ProjectsPage() {
                     <span className="px-2 py-0.5 bg-[#030914] border border-cyan-500/40 text-[10px] font-['Silkscreen',monospace] text-cyan-300">
                       {project.category ?? "Expedition"}
                     </span>
-                    {project.featured && (
-                      <span className="flex items-center gap-1 px-2 py-0.5 bg-amber-500/20 border border-amber-400/80 text-[10px] font-['Silkscreen',monospace] text-amber-300">
-                        <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
-                        <span>FLAGSHIP</span>
-                      </span>
-                    )}
                   </div>
 
                       <h2 className="font-['Press_Start_2P',monospace] text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors">
